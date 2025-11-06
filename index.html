@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>UP Hatfield 3D Map</title>
+    <script src="https://cesium.com/downloads/cesiumjs/releases/1.134/Build/Cesium/Cesium.js"></script>
+    <link href="https://cesium.com/downloads/cesiumjs/releases/1.134/Build/Cesium/Widgets/widgets.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">  
+</head>
+<body>
+    <!-- Add header bar -->
+    <header class="app-header">
+        <div class="header-content">
+            <h1>DATACARTA | UP Hatfield Campus 3D Map</h1>
+            <p class="subtitle">UP Zero Hunger Drive</p>
+        </div>
+    </header>
+
+    <div id="cesiumContainer"></div>
+    <div id="featurePopup" class="popup"></div>
+    
+    <!-- Path visibility controls -->
+    <div id="pathControls" class="button-panel" aria-label="Path controls">
+        <button id="togglePaths" class="path-btn" title="Toggle All Paths">All Paths</button>
+        <button id="toggleSuitable" class="path-btn" title="Show Suitable Buildings">Suitable Buildings</button>
+        <button id="toggleGardens" class="path-btn" title="Toggle Gardens">Gardens</button>
+    </div>
+
+    <!-- Legend Section -->
+    <div id="legend" class="legend" style="display: none;">
+        <h3>Legend</h3>
+        <ul>
+            <li><span class="legend-item" style="background-color: pink;"></span> Buildings</li>
+            <li><span class="legend-item" style="background-color: lime;"></span> Suitable Buildings</li>
+            <li><span class="legend-item" style="background-color: brown;"></span> Food Stalls</li>
+            <li><span class="legend-item" style="background-color: green;"></span> Compost Bins</li>
+            <li><span class="legend-item" style="background-color: cornflowerblue;"></span> Paths</li>
+            <li><span class="legend-item" style="background-color: darkgreen;"></span> Gardens</li>
+        </ul>
+    </div>
+
+    <!-- Toggle Legend Button -->
+    <button id="toggleLegend" class="toggle-btn">Toggle Legend</button>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
